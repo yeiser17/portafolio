@@ -1,0 +1,66 @@
+body {
+    background: #5f32ffd8;
+    padding: 30px;
+    margin: 10px;
+    text-align:center;
+}
+
+h1 {
+    
+    text-align: center;
+    color: rgb(11, 3, 3);
+    padding: 10px;
+    font-size:40;
+    margin: 0;
+}
+
+
+h2 {
+    text-align: center;
+    color: rgb(11, 3, 3);
+    padding: 5;
+    font-size: 30px;
+    margin: 0;
+}
+
+
+h3 {
+    text-align: center;
+    color: rgb(11, 3, 3);
+    padding: 10px;
+    font-size: 25px;
+
+}
+
+h4 {
+    text-align: center;
+    color: rgb(11, 3, 3);
+    padding: 10px;
+    font-size: 20px;
+}
+
+p {
+    
+    text-align:initial;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+} 
+
+li {
+    text-align: initial;
+    color: white;
+    padding: 15px;
+    font-size: 18PX;
+
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+}
+
+b {
+    color: black;
+}
